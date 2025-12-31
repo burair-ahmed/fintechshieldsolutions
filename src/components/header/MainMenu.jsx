@@ -34,6 +34,9 @@ const MainMenu = ({ navbarPlacement }) => {
 </ul>
 
                 </li>
+                <li className="dropdown">
+                    <Link href="/taxora" className="">Taxora</Link>
+                </li>
                 <li><Link href="/contact-us">Contact</Link></li>
             </ul>
         </>

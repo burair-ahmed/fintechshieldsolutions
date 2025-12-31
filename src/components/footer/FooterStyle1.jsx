@@ -65,6 +65,9 @@ const FooterStyle1 = ({ shape, shapeClass, logo, formStyle }) => {
                                             <Link href="/faq">FAQs</Link>
                                         </li>
                                         <li>
+                                            <Link href="/taxora">Taxora</Link>
+                                        </li>
+                                        <li>
                                             <Link href="/contact-us">Contact</Link>
                                         </li>
                                     </ul>
@@ -81,6 +84,7 @@ const FooterStyle1 = ({ shape, shapeClass, logo, formStyle }) => {
     <li><Link href="/services-details/software-development-integration">Software Development and Integration</Link></li>
     <li><Link href="/services-details/cybersecurity-services">Cybersecurity Services</Link></li>
     <li><Link href="/services-details/special-assignments">Special Assignments</Link></li>
+    <li><Link href="/taxora">Taxora (Taxation Dept)</Link></li>
 </ul>
 
                                 </div>

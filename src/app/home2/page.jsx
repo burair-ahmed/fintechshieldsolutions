@@ -23,6 +23,51 @@ export default function Home2() {
         <>
             <LayoutStyle2>
                 <BannerStyle2 />
+                
+                {/* Taxora Promotional Section */}
+                <div className="about-style-two-area default-padding">
+                    <div className="container">
+                        <div className="row align-center">
+                            <div className="col-lg-5 about-style-two">
+                                <div className="thumb">
+                                    <Image 
+                                        src="/assets/img/service/tax.jpg" 
+                                        alt="Taxora" 
+                                        width={800} 
+                                        height={600}
+                                        style={{ borderRadius: '10px' }}
+                                    />
+                                    <div className="shape">
+                                        <Image 
+                                            src="/assets/img/shape/anim-5.png" 
+                                            alt="Shape" 
+                                            width={200} 
+                                            height={200}
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-6 offset-lg-1 about-style-two">
+                                <div className="content">
+                                    <h2 className="title mb-30"><strong>Taxora</strong></h2>
+                                    <h5 className="sub-title text-primary mb-20" style={{ color: '#d33383'}}>Premier Taxation Department</h5>
+                                    <p className="mb-40">
+                                        We are expanding our horizons to serve you better. Taxora brings you expert tax solutions with the same reliability and excellence you expect from Fintech Shield Solutions.
+                                    </p>
+                                    <ul className="list-item mb-40">
+                                        <li><i className="fas fa-check-circle" style={{ color: '#d33383', marginRight: '10px' }}></i> Corporate & Personal Tax Filing</li>
+                                        <li><i className="fas fa-check-circle" style={{ color: '#d33383', marginRight: '10px' }}></i> Strategic Tax Planning</li>
+                                        <li><i className="fas fa-check-circle" style={{ color: '#d33383', marginRight: '10px' }}></i> Regulatory Compliance</li>
+                                    </ul>
+                                    <Link className="btn btn-gradient circle btn-md" href="/taxora">
+                                        Explore Taxora Services
+                                    </Link>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <FeatureStyle1 />
                 <ServicesStyle2 />
                 
@@ -35,37 +80,6 @@ export default function Home2() {
                 {/* <PartnerStyle1 sectionClass="default-padding" /> */}
                 <AboutStyle2 sectionClass="bg-gray" />
                 
-                {/* Taxora Promotional Section */}
-                <div className="taxora-promo-section default-padding-top pb-70">
-                    <div className="container">
-                        <div className="row align-center">
-                            <div className="col-lg-6">
-                                <div className="thumb">
-                                    <Image 
-                                        src="/assets/img/service/tax.jpg" 
-                                        alt="Taxora" 
-                                        width={800} 
-                                        height={600}
-                                        className="rounded shadow-lg"
-                                    />
-                                </div>
-                            </div>
-                            <div className="col-lg-6 pl-50 pl-md-15 pl-xs-15 mt-md-50 mt-xs-40">
-                                <div className="content">
-                                    <h4 className="sub-title">New Department</h4>
-                                    <h2 className="title">Fintech is proud to announce our <br /> Taxation Department: <strong>Taxora</strong></h2>
-                                    <p>
-                                        We are expanding our horizons to serve you better. Taxora brings you expert tax solutions with the same reliability and excellence you expect from Fintech Shield Solutions.
-                                    </p>
-                                    <Link className="btn btn-gradient circle btn-md" href="/taxora">
-                                        Explore Taxora Services
-                                    </Link>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
                 <FaqStyle1 />
                 {/* <TestimonialStyle2 /> */}
                 {/* <ProjectStyle2 projectTitle={true} /> */}

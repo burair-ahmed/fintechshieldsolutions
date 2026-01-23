@@ -8,7 +8,7 @@ import SingleBanner2 from './SingleBanner2';
 const BannerStyle2 = () => {
     return (
         <>
-            <div className="banner-area banner-style-two content-right navigation-icon-solid navigation-right-botom navigation-custom-large overflow-hidden bg-cover"
+            <div className="banner-area banner-style-two navigation-icon-solid navigation-right-botom navigation-custom-large overflow-hidden bg-cover"
                 style={{ background: `url(/assets/img/shape/banner.jpg)` }}>
                 <div className="banner-style-two-carousel">
                     <div className="swiper-wrapper">

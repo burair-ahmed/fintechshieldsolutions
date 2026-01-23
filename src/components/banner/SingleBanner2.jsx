@@ -9,22 +9,18 @@ const SingleBanner2 = ({ banner }) => {
         <>
             <div className="container">
                 <div className="row align-center">
-                    <div className="col-xl-7 col-lg-9">
-                        <div className="content">
+                    <div className="col-lg-12 d-flex flex-column justify-content-center align-items-center text-center">
+                        <div className="content" style={{ maxWidth: '800px', margin: '0 auto', width: '100%' }}>
                             <h2>{titleFirst} <br /> {titleLast}</h2>
-                            <p>{text}</p>
-                            <div className="button">
+                            <p style={{ textAlign: 'center', margin: '0 auto', paddingRight: '0' }}>{text}</p>
+                            <div className="button mt-30">
                                 <Link className="btn circle btn-theme btn-md radius animation" href="/contact-us">{btnText}</Link>{/* Just changed the link from contact us to home for client */}
                             </div>
                             <div className="shape-circle"></div>
                         </div>
                     </div>
                 </div>
-                <div className="banner-thumb">
-                    <Image src={`/assets/img/illustration/${thumb}`} alt="illustration" width={600} height={700} />
-                </div>
             </div>
-            <div className="banner-shape-right" style={{ background: `url(/assets/img/shape/${shape})` }}></div>
         </>
     );
 };

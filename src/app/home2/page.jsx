@@ -13,6 +13,7 @@ import ContactStyle2 from '@/components/contact/ContactStyle2';
 import FunFactStyle1 from '@/components/fun/FunFactStyle1';
 import BlogStyle2 from '@/components/blog/BlogStyle2';
 import Link from 'next/link';
+import TaxoraPopup from '@/components/popup/TaxoraPopup';
 
 export const metadata = {
     title: "Fintech Shield Solutions LLC"
@@ -21,6 +22,7 @@ export const metadata = {
 export default function Home2() {
     return (
         <>
+            <TaxoraPopup />
             <LayoutStyle2>
                 <BannerStyle2 />
                 
